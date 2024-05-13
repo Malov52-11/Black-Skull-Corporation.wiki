@@ -1,1 +1,1 @@
-![Диаграмма BSC](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/9b9f36b9-f0cb-477f-829d-5a426e4d8ca3)
+![211-2560x1600-weboboi-ru](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/16e391a4-29b1-4b4c-9dea-9eefa3cd07d8)
