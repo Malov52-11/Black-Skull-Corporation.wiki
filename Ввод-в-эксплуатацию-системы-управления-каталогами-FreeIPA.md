@@ -5,3 +5,5 @@
 ![image](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/5a287f8f-b5e6-47cf-b173-d8d9e8738eaf)
 ![image](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/51ac6919-d417-4f0f-8441-1a8df732ecb7)
 ![image](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/db2dbe2e-448e-4ca4-b92f-85dfca2a7bab)
+![image](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/4f87d055-5de1-4962-aa20-c6998e891de9)
+![image](https://github.com/Malov52-11/Black-Skull-Corporation/assets/159921152/1c00cd7d-f7f6-4eee-9a2c-08f5215faf63)
